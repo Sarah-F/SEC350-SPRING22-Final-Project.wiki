@@ -1,12 +1,3 @@
-Welcome to the SEC350-SPRING22-Final-Project wiki!
-
-### Things To Do . . .
-- SIEM Configuration
-- 6 Log Feeds
-- SIEM and Log Documentation
-- Firewall Rules and Policies
-- Video
-
 ***
 ### Milestones
 ***
