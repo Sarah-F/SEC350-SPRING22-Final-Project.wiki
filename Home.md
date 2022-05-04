@@ -1,4 +1,9 @@
 ***
+## Project Introduction
+***
+Group3 will use Wazuh as the SIEM of choice. Our VyOS firewall will be used as our main firewall between the WAN interface and our other interfaces within our segmented network(LAN and DMZ) while vyos will be used as our internal firewall between our LAN segment and our MGMT segment. The web server will host apache. 
+
+***
 ### Milestones
 ***
 |  ##  |  Milestones  |  Points  |  Description  |  Related Pages  |  Complete?  |
